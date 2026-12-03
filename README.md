@@ -2,6 +2,8 @@
 
 # laptop-refurbish-tracker
 
+[![ci](https://github.com/andrew-myers-collab/laptop-refurbish-tracker/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/laptop-refurbish-tracker/actions/workflows/ci.yml)
+
 Charities that refurbish donated laptops need to show, for each machine, that the old data was removed before it went to a new user. Too often the proof is a note on a sticky label. This tool tracks each laptop from intake to hand-out in a local SQLite database. It blocks the next step until the wipe, which an external tool performed, is recorded with who did it and who checked it. Python 3.12+, standard library only.
 
 ## Quick start
